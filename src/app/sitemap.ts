@@ -8,6 +8,7 @@ const staticRoutes: { path: string; priority: number; changeFrequency: "weekly" 
   { path: "", priority: 1, changeFrequency: "weekly" },
   { path: "/products", priority: 0.8, changeFrequency: "weekly" },
   { path: "/products/offboardpilot", priority: 0.8, changeFrequency: "weekly" },
+  { path: "/products/onboardpilot", priority: 0.8, changeFrequency: "weekly" },
   { path: "/aihat", priority: 0.8, changeFrequency: "weekly" },
   { path: "/journal", priority: 0.8, changeFrequency: "weekly" },
   { path: "/resources", priority: 0.6, changeFrequency: "monthly" },

@@ -58,7 +58,54 @@ export const youtubeEmbedUrl = (id: string) => `https://www.youtube-nocookie.com
 
 const OFFBOARDPILOT_VIDEO_ID = "mgIQthp62zA";
 
+const ONBOARDPILOT_VIDEO_ID = "QF0eUq-heTs";
+
 export const journalArticles: JournalArticle[] = [
+  {
+    slug: "automate-employee-onboarding",
+    title: "How to Automate Employee Onboarding Across Active Directory and Microsoft 365",
+    seoTitle: "Automate Employee Onboarding in Active Directory and Microsoft 365",
+    description:
+      "See how OnboardPilot guides new-hire provisioning in Active Directory and Microsoft 365, from account creation to Exchange Online mailbox verification.",
+    excerpt:
+      "Follow a fictional new hire from Active Directory account creation through Entra ID sync, technician-led licensing, and Exchange Online mailbox verification.",
+    category: "Infrastructure Automation",
+    author: "Randall Lewis",
+    datePublished: "2026-11-28",
+    dateLabel: "November 28, 2026",
+    image: {
+      url: youtubeThumbnail(ONBOARDPILOT_VIDEO_ID),
+      alt: "OnboardPilot engineering demonstration, New Hire to Mailbox",
+      width: 480,
+      height: 360,
+    },
+    video: {
+      youtubeId: ONBOARDPILOT_VIDEO_ID,
+      title: "Automate New-Hire Setup in Active Directory and Microsoft 365 | OnboardPilot",
+      description:
+        "A hybrid lab walkthrough showing Active Directory user provisioning, Entra ID verification, technician-led Microsoft 365 licensing, and Exchange Online mailbox verification.",
+      uploadDate: "2026-11-28",
+      duration: "PT3M14S",
+    },
+    relatedProject: {
+      name: "OnboardPilot",
+      href: "/products/onboardpilot",
+      repository: "https://github.com/Beyond-Automation/OnboardPilot",
+    },
+    keywords: [
+      "automate employee onboarding",
+      "Active Directory user provisioning",
+      "Microsoft 365 onboarding automation",
+      "PowerShell new-hire provisioning",
+      "Microsoft Entra ID provisioning",
+    ],
+    featured: true,
+    feature: {
+      heading: "Automating Employee Onboarding Across Active Directory and Microsoft 365",
+      copy: "Watch OnboardPilot create a lab account, find it in Entra ID, hand licensing to the technician, and verify the Exchange Online mailbox.",
+      tags: ["Infrastructure Automation", "Open source · MIT", "Lab demonstration"],
+    },
+  },
   {
     slug: "automate-employee-offboarding",
     title: "How to Automate Employee Offboarding Across Active Directory and Microsoft 365",
@@ -100,12 +147,6 @@ export const journalArticles: JournalArticle[] = [
       "Microsoft Entra ID offboarding",
       "Exchange Online offboarding",
     ],
-    featured: true,
-    feature: {
-      heading: "Automating Employee Offboarding Across Active Directory and Microsoft 365",
-      copy: "See how OffboardPilot coordinates account disablement, cloud session revocation, mailbox management, licensing, and group membership cleanup through a repeatable hybrid offboarding workflow.",
-      tags: ["Infrastructure Automation", "Open source · MIT", "Lab demonstration"],
-    },
   },
   {
     slug: "building-aihat-v1",
