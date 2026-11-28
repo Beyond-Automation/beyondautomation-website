@@ -35,6 +35,17 @@ export const projects: Project[] = [
     cta: "Explore OffboardPilot",
   },
   {
+    name: "OnboardPilot",
+    status: "Open Source",
+    release: "v1.0.0",
+    license: "MIT license · source on GitHub",
+    tagline: "Hybrid AD + Microsoft 365 onboarding",
+    description:
+      "A guided PowerShell workflow for new-hire provisioning, from Active Directory account creation through Entra ID and Exchange Online mailbox verification.",
+    href: "/products/onboardpilot",
+    cta: "Explore OnboardPilot",
+  },
+  {
     name: "AIHAT",
     status: "Free Download",
     release: "v1.2.0",
