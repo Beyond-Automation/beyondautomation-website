@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 export const metadata: Metadata = {
   alternates: { canonical: "/resources" },
   title: "Resources",
-  description: "Product demos, engineering notes, and practical resources for infrastructure health, patch readiness, and network troubleshooting.",
+  description: "Product demos, engineering notes, and practical resources for infrastructure health and patch readiness.",
 };
 
 export default function ResourcesPage() {
@@ -32,12 +32,6 @@ export default function ResourcesPage() {
               <h2>PatchPilot</h2>
               <p>Follow the Windows patch-health work focused on evidence, coverage, readiness, and remediation decisions.</p>
               <strong>Follow PatchPilot →</strong>
-            </a>
-            <a className="ba-roadmap-card" href="/journal">
-              <span className="ba-roadmap-status status-launching">Launching</span>
-              <h2>NetFixLab</h2>
-              <p>Follow the diagnosis-first network troubleshooting work designed to isolate problems before unnecessary fixes or purchases.</p>
-              <strong>Follow NetFixLab →</strong>
             </a>
             <a className="ba-roadmap-card" href="/journal">
               <span className="ba-roadmap-status status-growing">Growing</span>

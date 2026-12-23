@@ -12,7 +12,6 @@ const productLinks: FooterItem[] = [
   { title: "OffboardPilot", detail: "Open-source hybrid offboarding automation", href: "/products/offboardpilot" },
   { title: "AIHAT", detail: "Infrastructure Health Audit Toolkit", href: "/aihat" },
   { title: "PatchPilot", detail: "Windows patch-health assessment", href: "/journal" },
-  { title: "NetFixLab", detail: "Network troubleshooting and diagnostics", href: "/journal" },
 ];
 
 const resourceLinks: FooterItem[] = [

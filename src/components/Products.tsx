@@ -17,15 +17,6 @@ const products = [
     href: "/products",
     cta: "View PatchPilot",
   },
-  {
-    name: "NetFixLab",
-    status: "Launching",
-    eyebrow: "Network troubleshooting",
-    description:
-      "A practical troubleshooting experience for common network problems, built around deterministic diagnostics, clear guidance, and search-first discovery.",
-    href: "/products",
-    cta: "View NetFixLab",
-  },
 ];
 
 const futureProducts = [

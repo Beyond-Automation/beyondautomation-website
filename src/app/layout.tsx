@@ -22,7 +22,6 @@ export const metadata: Metadata = {
     "Windows health audit",
     "Windows patch health",
     "patch readiness",
-    "network troubleshooting",
     "infrastructure health",
   ],
   authors: [{ name: "Beyond Automation" }],

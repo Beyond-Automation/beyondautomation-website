@@ -67,15 +67,4 @@ export const projects: Project[] = [
     href: "/journal",
     cta: "Follow the build",
   },
-  {
-    name: "NetFixLab",
-    status: "Live",
-    release: "Live at netfixlab.com",
-    license: "Free guidance site",
-    tagline: "Diagnosis-first network troubleshooting",
-    description:
-      "Diagnosis-first network troubleshooting guidance that helps people isolate problems before spending money on the wrong fix.",
-    href: "https://netfixlab.com",
-    cta: "Visit NetFixLab",
-  },
 ];
