@@ -99,7 +99,7 @@ export default function Hero() {
 
           <h1 className="hero-title">Automate the employee lifecycle.</h1>
 
-          <p className="hero-description">OnboardPilot and OffboardPilot bring repeatable identity operations to Active Directory, Microsoft Entra ID, and Microsoft 365 — guided PowerShell workflows with logging, safe retries, and audit trails.</p>
+          <p className="hero-description">OnboardPilot and OffboardPilot bring repeatable identity operations to Active Directory, Microsoft Entra ID, and Microsoft 365 — guided PowerShell workflows with logging, guided checks, and audit trails.</p>
 
           <div className="hero-actions">
             <a href="/products/onboardpilot" className="ba-button ba-button-primary">
