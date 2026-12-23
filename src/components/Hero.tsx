@@ -1,7 +1,8 @@
 import { projects } from "@/content/projects";
 
 /**
- * Organization-focused homepage hero. The visual shows the whole Beyond
+ * Homepage hero. The copy leads with the employee lifecycle (OnboardPilot and
+ * OffboardPilot), with AIHAT as the free front door. The visual shows the whole Beyond
  * Automation portfolio and the open engineering workflow, with every project
  * given the same weight. Product-specific visuals (such as the AIHAT
  * dashboard) live on their own product pages.
@@ -12,6 +13,12 @@ const workflow = [
   { step: "02", label: "Document", detail: "Engineering Journal" },
   { step: "03", label: "Demonstrate", detail: "YouTube lab demos" },
   { step: "04", label: "Publish", detail: "GitHub, open to contributors" },
+];
+
+const trustPoints = [
+  "Open source (MIT)",
+  "Built by a Senior Infrastructure Solutions Engineer",
+  "No telemetry",
 ];
 
 function OrganizationVisual() {
@@ -90,34 +97,31 @@ export default function Hero() {
             Open-source infrastructure engineering
           </span>
 
-          <h1 className="hero-title">Engineering Smarter <span className="text-gradient">IT Operations.</span></h1>
+          <h1 className="hero-title">Automate the employee lifecycle.</h1>
 
-          <p className="hero-description">Beyond Automation develops practical infrastructure software, open-source automation solutions, and technical resources for engineers who want to build better systems.</p>
+          <p className="hero-description">OnboardPilot and OffboardPilot bring repeatable identity operations to Active Directory, Microsoft Entra ID, and Microsoft 365 — guided PowerShell workflows with logging, safe retries, and audit trails.</p>
 
           <div className="hero-actions">
-            <a href="/products" className="ba-button ba-button-primary">
-              Explore Our Projects
-              <span className="ml-2">→</span>
+            <a href="/products/onboardpilot" className="ba-button ba-button-primary">
+              Try OnboardPilot
+              <span className="ml-2" aria-hidden="true">→</span>
             </a>
-            <a href="/journal" className="ba-button ba-button-secondary">
-              Engineering Journal
+            <a href="/products/offboardpilot#demo" className="ba-button ba-button-secondary">
+              Watch OffboardPilot lab
             </a>
           </div>
 
-          <div className="hero-proof-grid">
-            {[
-              ["Open Source", "Inspect, adapt, contribute", "⌁"],
-              ["Real Infrastructure", "Built and tested in a hybrid lab", ">_"],
-              ["Engineering Education", "Articles and video demos", "◇"],
-            ].map(([title, detail, icon]) => (
-              <div key={title} className="hero-proof-card">
-                <span className="proof-icon">{icon}</span>
-                <div>
-                  <p className="proof-title">{title}</p>
-                  <p className="proof-detail">{detail}</p>
-                </div>
-              </div>
+          <ul className="hero-trust-line" aria-label="Why trust these tools">
+            {trustPoints.map((point) => (
+              <li key={point}>{point}</li>
             ))}
+          </ul>
+
+          <div className="hero-front-door">
+            <p><strong>New here?</strong> Start free with AIHAT — Windows health audit in minutes.</p>
+            <a href="/aihat" className="hero-front-door-link">
+              Download AIHAT <span aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
 

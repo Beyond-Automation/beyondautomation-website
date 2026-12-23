@@ -3574,3 +3574,68 @@ a { text-decoration: none; }
   .ba-mobile-menu-button,
   .ba-mobile-navigation { display:none; }
 }
+
+/* Homepage hero: trust line and AIHAT front door */
+.hero-trust-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.5rem;
+  margin: 1.6rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .875rem;
+  color: #94a3b8;
+}
+
+.hero-trust-line li + li {
+  position: relative;
+}
+
+.hero-trust-line li + li::before {
+  content: "·";
+  position: absolute;
+  left: -.9rem;
+}
+
+.hero-front-door {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  max-width: 42rem;
+  margin-top: 1.6rem;
+  padding: .8rem 1.1rem;
+  border: 1px solid rgba(125,211,252,.2);
+  border-radius: .9rem;
+  background: rgba(5,14,30,.62);
+}
+
+.hero-front-door p {
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.hero-front-door strong { color: #f8fafc; }
+
+.hero-front-door-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .5rem;
+  font-size: .875rem;
+  font-weight: 800;
+  color: #67e8f9;
+}
+
+.hero-front-door-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+@media (max-width: 600px) {
+  .hero-trust-line { flex-direction: column; }
+  .hero-trust-line li + li::before { content: none; }
+}

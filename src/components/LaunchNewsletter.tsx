@@ -5,6 +5,8 @@ import { trackEvent } from "@/lib/analytics";
 
 type SubmissionState = "idle" | "submitting" | "success" | "error";
 
+const dispatchName = "Beyond Automation Dispatch";
+
 type LaunchNewsletterProps = {
   /** Hidden `source` field recorded with the Netlify form submission. */
   source?: string;
@@ -14,8 +16,8 @@ type LaunchNewsletterProps = {
 
 export default function LaunchNewsletter({
   source = "website-dispatch",
-  heading = "Get new engineering work as it ships.",
-  description = "BA Dispatch shares new open-source projects, engineering articles, lab demonstrations, and community updates from Beyond Automation. Practical infrastructure engineering, written by engineers.",
+  heading = dispatchName,
+  description = "One practical email for IT pros: identity automation lessons, product releases, and lab walkthroughs. No hype, no spam.",
 }: LaunchNewsletterProps = {}) {
   const [submissionState, setSubmissionState] = useState<SubmissionState>("idle");
 
@@ -57,7 +59,7 @@ export default function LaunchNewsletter({
       <div className="ba-container">
         <div className="ba-newsletter-card">
           <div>
-            <p>Beyond Automation Dispatch</p>
+            {heading !== dispatchName && <p>{dispatchName}</p>}
             <h2>{heading}</h2>
             <span>{description}</span>
           </div>
@@ -85,7 +87,7 @@ export default function LaunchNewsletter({
               />
 
               <button type="submit" disabled={submissionState === "submitting"}>
-                {submissionState === "submitting" ? "Joining..." : "Follow the build"}
+                {submissionState === "submitting" ? "Joining..." : "Join the Dispatch"}
               </button>
             </div>
 
@@ -103,7 +105,7 @@ export default function LaunchNewsletter({
 
             {submissionState === "idle" && (
               <small>
-                No spam. Unsubscribe anytime. See our <a href="/privacy">privacy policy</a>.
+                Unsubscribe anytime. See our <a href="/privacy">privacy policy</a>.
               </small>
             )}
           </form>
