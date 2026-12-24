@@ -31,22 +31,6 @@ const paths = [
     href: "/journal",
     featured: false,
   },
-  {
-    label: "Live",
-    name: "NetFixLab",
-    price: "Live web experience",
-    description: "Practical network troubleshooting guidance built around diagnosis first.",
-    features: [
-      "Troubleshooting workflows",
-      "Diagnostic guidance",
-      "Practical equipment guidance",
-      "Public customer experience",
-      "Private implementation source",
-    ],
-    cta: "Visit NetFixLab",
-    href: "https://netfixlab.com",
-    featured: false,
-  },
 ];
 
 function CheckIcon() {

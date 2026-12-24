@@ -7,7 +7,6 @@ The public website for Beyond Automation — an infrastructure engineering, open
 - **OffboardPilot** — open-source (MIT) hybrid AD + Microsoft 365 offboarding automation
 - **AIHAT** — free, signed Windows infrastructure health audit tool (private source)
 - **PatchPilot** — Windows patch-health assessment (in development)
-- **NetFixLab** — diagnosis-first network troubleshooting
 - **Engineering Journal** — technical articles and lab demonstrations (see `docs/PUBLISHING.md`)
 
 Each project's availability and license is verified against its repository before it is described on the site. Released open-source projects link to their GitHub repositories; projects with private source say so.
